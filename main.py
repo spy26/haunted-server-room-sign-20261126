@@ -11,4 +11,6 @@ assert "\n" not in SIGN, "entry must be a single line"
 assert len(SIGN) <= 120, f"entry must be at most 120 characters, got {len(SIGN)}"
 
 if __name__ == "__main__":
+    line = SIGN.strip()
+    assert 1 <= len(line) <= 120, "entry must be 1-120 non-whitespace characters"
     print(SIGN)
